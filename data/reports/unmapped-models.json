@@ -1,5 +1,5 @@
 {
-  "count": 561,
+  "count": 562,
   "note": "以下模型名称来自数据源原文，尚未建立到注册表的映射。请人工在 models.yml/aliases.yml 中补充别名；同名不同版本禁止自动合并。",
   "unmapped": [
     {
@@ -3914,6 +3914,13 @@
       "raw_name": "Qwen3.8-Max-0902",
       "source_id": "terminalbench",
       "temp_id": "unmapped--terminalbench--qwen3.8-max-0902"
+    },
+    {
+      "example_url": "https://www.tbench.ai/?version=4.0",
+      "occurrences": 1,
+      "raw_name": "Qwen4 Max",
+      "source_id": "terminalbench",
+      "temp_id": "unmapped--terminalbench--qwen4-max"
     },
     {
       "example_url": "https://www.tbench.ai/?version=4.0",
