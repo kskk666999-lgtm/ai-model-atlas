@@ -1,5 +1,5 @@
 {
-  "count": 563,
+  "count": 564,
   "note": "以下模型名称来自数据源原文，尚未建立到注册表的映射。请人工在 models.yml/aliases.yml 中补充别名；同名不同版本禁止自动合并。",
   "unmapped": [
     {
@@ -3634,6 +3634,13 @@
       "raw_name": "openai/gpt-5-2025-08-07",
       "source_id": "swebench",
       "temp_id": "unmapped--swebench--openai-gpt-5-2025-08-07"
+    },
+    {
+      "example_url": "https://www.tbench.ai/?version=4.0",
+      "occurrences": 1,
+      "raw_name": "Amazon Ergo 1.0",
+      "source_id": "terminalbench",
+      "temp_id": "unmapped--terminalbench--amazon-ergo-1.0"
     },
     {
       "example_url": "https://www.tbench.ai/?version=4.0",

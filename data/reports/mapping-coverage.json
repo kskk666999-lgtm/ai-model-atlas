@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T13:33:38Z",
+ "generated_at": "2026-12-05T08:55:09Z",
  "benchmarks": [
   {
    "benchmark_id": "bfcl-v4-memory",
@@ -606,10 +606,10 @@
    "sources": [
     "terminalbench"
    ],
-   "total_records": 69,
-   "distinct_models": 56,
+   "total_records": 70,
+   "distinct_models": 57,
    "mapped_distinct_models": 10,
-   "mapped_rate": 0.1786,
+   "mapped_rate": 0.1754,
    "eligible_for_composite": false,
    "reason": "未通过门槛（映射覆盖率/参评模型数不足）"
   }
